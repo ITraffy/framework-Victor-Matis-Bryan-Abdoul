@@ -8,4 +8,28 @@
     clip-path: inset(50%);
     white-space: nowrap;
   }
+
+  .text-center {
+    text-align: center;
+  }
+
+  .text-muted {
+    color: var(--color-text-muted);
+  }
+
+  .font-bold {
+    font-weight: 700;
+  }
+
+  .gap-s {
+    gap: var(--space-s);
+  }
+
+  .gap-m {
+    gap: var(--space-m);
+  }
+
+  .gap-l {
+    gap: var(--space-l);
+  }
 }

@@ -6,24 +6,31 @@
     @each $name, $value in p.$colors {
       --color-#{$name}: #{$value};
     }
+
     @each $name, $value in p.$spaces {
       --space-#{$name}: #{$value};
     }
+
     @each $name, $value in p.$font-sizes {
       --font-size-#{$name}: #{$value};
     }
+
     @each $name, $value in p.$radius {
       --radius-#{$name}: #{$value};
     }
+
     @each $name, $value in p.$font-weights {
       --font-weight-#{$name}: #{$value};
     }
+
     @each $name, $value in p.$line-heights {
       --line-height-#{$name}: #{$value};
     }
+
     @each $name, $value in p.$letter-spacings {
       --letter-spacing-#{$name}: #{$value};
     }
+
     @each $name, $value in p.$border-widths {
       --border-width-#{$name}: #{$value};
     }
