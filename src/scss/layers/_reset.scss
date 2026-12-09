@@ -1,3 +1,4 @@
+// Reset : enlève les styles par défaut gênants du navigateur.
 @layer reset {
   *,
   *::before,
@@ -9,30 +10,18 @@
     margin: 0;
   }
 
+  body {
+    min-block-size: 100vh;
+  }
+
   img,
-  picture,
-  svg,
-  video {
+  picture {
     display: block;
     max-inline-size: 100%;
   }
 
   input,
-  button,
-  textarea,
-  select {
+  button {
     font: inherit;
   }
-
-  // Seule exception permise à la règle declaration-no-important
-  /* stylelint-disable declaration-no-important */
-  @media (prefers-reduced-motion: reduce) {
-    *,
-    *::before,
-    *::after {
-      animation-duration: 0.01ms !important;
-      transition-duration: 0.01ms !important;
-    }
-  }
-  /* stylelint-enable declaration-no-important */
 }

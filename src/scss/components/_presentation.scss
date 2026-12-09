@@ -1,0 +1,37 @@
+// Présentation : texte à gauche, photo à droite.
+@layer components {
+  // Sur petit conteneur : une colonne
+  .presentation {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-xl);
+  }
+
+  .presentation__text {
+    max-inline-size: 38rem;
+  }
+
+  .presentation__title {
+    font-size: var(--font-size-xl);
+  }
+
+  // Lignes courtes, comme dans la maquette
+  .presentation__text p {
+    max-inline-size: 38ch;
+  }
+
+  .presentation__image {
+    inline-size: 100%;
+    block-size: auto;
+    object-fit: cover;
+  }
+
+  // Container query : 2 colonnes si le conteneur dépasse 768 px
+  @container (width > 48rem) {
+    .presentation {
+      grid-template-columns: 1fr 42%;
+      gap: var(--space-2xl);
+      align-items: start;
+    }
+  }
+}

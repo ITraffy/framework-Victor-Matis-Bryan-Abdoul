@@ -1,34 +1,55 @@
-@layer base {
-  @font-face {
-    font-family: Outfit;
-    src: url("../assets/fonts/outfit-latin.woff2") format("woff2");
-    font-weight: 100 900;
-    font-display: swap;
-  }
+@use "../abstracts/tools" as *;
 
+// Police Inter, auto-hébergée en WOFF2
+@font-face {
+  font-family: Inter;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../assets/fonts/inter-latin-400-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: Inter;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../assets/fonts/inter-latin-700-normal.woff2") format("woff2");
+}
+
+// Base : les éléments HTML nus, sans classe.
+@layer base {
   body {
-    font-family: var(--font-family);
+    font-family: var(--font-sans);
     font-size: var(--font-size-m);
-    line-height: 1.6;
+    line-height: 1.4;
     color: var(--color-text);
     background: var(--color-surface);
   }
 
-  h1,
-  h2,
-  h3 {
-    line-height: 1.2;
-  }
-
   h1 {
     font-size: var(--font-size-xl);
-  }
-
-  h2 {
-    font-size: var(--font-size-l);
+    line-height: 1.05;
   }
 
   a {
-    color: var(--color-primary);
+    color: inherit;
+    text-underline-offset: 0.15em;
+
+    @include focus-ring;
+  }
+
+  ::placeholder {
+    color: var(--color-text-muted);
+    opacity: 1;
+  }
+
+  // Animations coupées si l'utilisateur le demande
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      transition-duration: 0.01ms !important;
+      animation-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
   }
 }

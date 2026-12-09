@@ -1,28 +1,61 @@
 <!doctype html>
-<html lang="fr">
+<html lang="en">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Accueil – Nom du site</title>
-    <meta name="description" content="Page d'accueil intégrée à partir de la maquette.">
+    <title>Squarespace Circle</title>
+    <meta name="description" content="Squarespace Circle, the partner program for creative professionals.">
+    <link rel="preload" href="assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="css/main.css">
     <script type="module" src="js/main.js"></script>
   </head>
+
   <body>
-    <a class="visually-hidden" href="#content">Aller au contenu</a>
-    <header class="container">
-      <nav aria-label="Navigation principale">
-        <a href="index.html">Accueil</a>
-        <a href="style-guide.html">Guide de style</a>
-      </nav>
-    </header>
-    <main id="content" class="container stack">
-      <h1>Page d'accueil</h1>
-      <p>Remplacez ce contenu par la première page de votre maquette.</p>
-      <p><a class="button" href="style-guide.html">Voir le guide de style</a></p>
+    <!-- Lien d'évitement : visible seulement au clavier -->
+    <a class="skip-link" href="#content">Skip to content</a>
+
+    <!-- La navbar sera intégrée par ton collègue ici -->
+
+    <main id="content" class="container">
+
+      <!-- Bloc de présentation : texte à gauche, photo à droite -->
+      <section class="presentation" aria-labelledby="presentation-title">
+
+        <div class="presentation__text stack stack--large">
+
+          <div class="stack">
+            <h1 class="presentation__title" id="presentation-title">Squarespace<br>Circle</h1>
+            <p class="presentation__subtitle">Squarespace’s partner program for creative professionals.</p>
+          </div>
+
+          <div class="stack">
+            <p>Build or contribute to three Squarespace websites to join. Enter your email, and we’ll notify you once you’re eligible.</p>
+
+            <form class="email-form">
+              <label class="visually-hidden" for="email">Your email address</label>
+              <input class="email-form__input" id="email" name="email" type="email" autocomplete="email" placeholder="email@example.com" required>
+              <button class="email-form__button" type="submit">
+                <span class="visually-hidden">Submit email</span>
+                <span aria-hidden="true">→</span>
+              </button>
+            </form>
+
+            <p class="small-text">By entering your email, you indicate that you have read and understood our <a href="https://www.squarespace.com/privacy">Privacy Policy</a> and agree to receive marketing from Squarespace.</p>
+          </div>
+
+          <hr class="separator">
+
+          <p>If you have three active Squarespace websites, you’re eligible to <a class="arrow-link" href="https://www.squarespace.com/circle">Join Circle today</a></p>
+
+        </div>
+
+        <!-- Photo : AVIF, sinon WebP ; le navigateur choisit la taille -->
+          <img class="presentation__image" src="assets/img/image.png" alt="A creative professional sitting in a leather armchair, typing on a laptop." width="1280" height="1450">
+
+      </section>
+
     </main>
-    <footer class="container">
-      <p>Maquette : « Titre » par Auteur, Figma Community, CC BY 4.0.</p>
-    </footer>
+
+    <!-- Pied de page qui cite la maquette (obligatoire) : à venir -->
   </body>
 </html>
