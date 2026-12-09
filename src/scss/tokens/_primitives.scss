@@ -12,7 +12,7 @@ $colors: (
   "orange": oklch(62.8211% 0.191447 35.935deg), // #E45026
 );
 
-// Espacements Pricing observés et échelle commune proposée.
+// Espacements Pricing observés
 $spaces: (
   "2xs": 0.25rem,
   "xs": 0.5rem,
@@ -47,7 +47,7 @@ $spaces: (
   "160": 10rem,
 );
 
-// Tailles Figma en rem (base 16px). Titres fluides : choix responsive.
+// Tailles Figma en rem (base 16px).
 $font-sizes: (
   "s": 0.875rem,
   "m": 1rem,
@@ -68,7 +68,7 @@ $font-sizes: (
   "120": clamp(3.75rem, 5.35714vw, 7.5rem),
   "168": clamp(5.25rem, 7.5vw, 10.5rem),
 );
-// Rayons proposés, angles carrés observés sur Pricing.
+// Rayons proposés
 $radius: ("none": 0, "s": 0.25rem, "m": 0.5rem, "l": 1rem, "pill": 999rem);
 $font-weights: ("regular": 400, "bold": 700);
 $line-heights: ("tight": 1, "large": 1.2, "body": 1.4, "display": 0.928571);
