@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/main.css" />
+    <script type="module" src="js/main.js"></script>
+    <title>Blog</title>
+  </head>
+  <body>
+    <div class="top-bar"></div>
+
+    <header class="header">
+      <a href="/" class="logo" aria-label="Accueil">
+        <img
+          src="/assets/img/squarespace-logo-horizontal-black.svg"
+          alt="Logo du site"
+        />
+      </a>
+
+      <nav aria-label="Menu principal">
+        <ul class="menu">
+          <li>
+            <details name="header-menu">
+              <summary>
+                Products <span class="chevron" aria-hidden="true"></span>
+              </summary>
+              <ul class="sous-menu">
+                <li><a href="/produit-1">Produit 1</a></li>
+                <li><a href="/produit-2">Produit 2</a></li>
+              </ul>
+            </details>
+          </li>
+
+          <li><a href="/templates">Templates</a></li>
+
+          <li>
+            <details name="header-menu">
+              <summary>
+                Resources <span class="chevron" aria-hidden="true"></span>
+              </summary>
+              <ul class="sous-menu">
+                <li><a href="/blog">Blog</a></li>
+                <li><a href="/aide">Aide</a></li>
+              </ul>
+            </details>
+          </li>
+        </ul>
+      </nav>
+
+      <section class="buttons">
+        <a href="/login" class="button button--light">LOG IN</a>
+        <a href="/signup" class="button button--dark">GET STARTED</a>
+      </section>
+    </header>
+
+    <main class="container">
+      <!-- Titre de la page d'accueil -->
+      <h1 class="title-home">MAKING —IT</h1>
+
+      <!-- Navbar en bas de la page d'accueil -->
+      <nav class="category-nav" aria-label="Catégories">
+        <ul class="category-nav__list">
+          <li>
+            <a class="category-nav__link" href="#all" aria-current="page"
+              >All Categories</a
+            >
+          </li>
+          <li><a class="category-nav__link" href="#on-trend">On Trend</a></li>
+          <li><a class="category-nav__link" href="#makers">Makers</a></li>
+          <li><a class="category-nav__link" href="#know">Know</a></li>
+          <li><a class="category-nav__link" href="#video">Video</a></li>
+          <li>
+            <a class="category-nav__link" href="#product-updates"
+              >Product Updates</a
+            >
+          </li>
+        </ul>
+      </nav>
+
+      <section class="trend"></section>
+    </main>
+
+    <footer></footer>
+  </body>
+</html>
