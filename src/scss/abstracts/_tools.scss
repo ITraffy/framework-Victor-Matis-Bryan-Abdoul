@@ -24,7 +24,9 @@ $breakpoints: (
     @error "Point de rupture inconnu : #{$name}";
   }
 
-  @media (width >= map.get($breakpoints, $name)) {
+  $breakpoint: map.get($breakpoints, $name);
+
+  @media (width >= $breakpoint) {
     @content;
   }
 }

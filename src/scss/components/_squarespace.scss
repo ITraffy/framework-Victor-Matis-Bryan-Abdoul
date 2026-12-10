@@ -6,7 +6,6 @@
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   align-items: start;
   gap: clamp(48px, 10.7vw, 106px);
-
   padding: 40px 29px;
   max-width: 1440px;
   margin: 0 auto;
@@ -55,7 +54,7 @@
   height: 46px;
   padding: 0 15px;
   box-sizing: border-box;
-  background: #eeeeee;
+  background: #eee;
 }
 
 .circle-email-input {
@@ -119,7 +118,7 @@
 
 /* RESPONSIVE */
 
-@media (max-width: 768px) {
+@media (width <= 768px) {
   .circle-presentation {
     grid-template-columns: 1fr;
     gap: 30px;

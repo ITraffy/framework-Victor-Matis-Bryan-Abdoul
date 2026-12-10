@@ -4,6 +4,19 @@
     margin-inline: auto;
   }
 
+  .pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(
+    auto-fit,
+    minmax(min(100%, 17rem), 1fr)
+    );
+    gap: var(--space-17);
+}
+
+ .pricing-hero {
+  padding-block: var(--space-80) var(--space-48);
+}
+
   .container--wide {
     max-inline-size: 87.5rem;
     inline-size: calc(100% - 2 * var(--space-m));
