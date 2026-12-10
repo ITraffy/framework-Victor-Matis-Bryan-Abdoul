@@ -1,55 +1,53 @@
-@use "../abstracts/tools" as *;
-
-// Police Inter, auto-hébergée en WOFF2
-@font-face {
-  font-family: Inter;
-  font-weight: 400;
-  font-display: swap;
-  src: url("../assets/fonts/inter-latin-400-normal.woff2") format("woff2");
-}
-
-@font-face {
-  font-family: Inter;
-  font-weight: 700;
-  font-display: swap;
-  src: url("../assets/fonts/inter-latin-700-normal.woff2") format("woff2");
-}
-
-// Base : les éléments HTML nus, sans classe.
 @layer base {
+ @font-face {
+  font-family: Arimo;
+  src: url("../assets/fonts/arimo-regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Arimo;
+  src: url("../assets/fonts/arimo-bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
   body {
-    font-family: var(--font-sans);
+    min-block-size: 100vh;
+    font-family: var(--font-family);
     font-size: var(--font-size-m);
-    line-height: 1.4;
+    line-height: 1.6;
     color: var(--color-text);
     background: var(--color-surface);
   }
 
+  h1,
+  h2,
+  h3 {
+    line-height: 1.2;
+  }
+
   h1 {
     font-size: var(--font-size-xl);
-    line-height: 1.05;
+  }
+
+  h2 {
+    font-size: var(--font-size-l);
+  }
+
+  h3 {
+    font-size: var(--font-size-m);
   }
 
   a {
-    color: inherit;
-    text-underline-offset: 0.15em;
-
-    @include focus-ring;
+    color: var(--color-primary);
   }
 
-  ::placeholder {
-    color: var(--color-text-muted);
-    opacity: 1;
-  }
-
-  // Animations coupées si l'utilisateur le demande
-  @media (prefers-reduced-motion: reduce) {
-    *,
-    *::before,
-    *::after {
-      transition-duration: 0.01ms !important;
-      animation-duration: 0.01ms !important;
-      scroll-behavior: auto !important;
-    }
+  :focus-visible {
+    outline: 2px solid var(--color-text);
+    outline-offset: var(--space-2xs);
   }
 }
