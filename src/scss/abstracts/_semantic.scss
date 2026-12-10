@@ -1,0 +1,23 @@
+// Sémantiques : le rôle de chaque couleur (valeur = un primitif).
+
+// Thème clair
+$colors: (
+  "primary": "gray-1000",       // bouton noir
+  "primary-contrast": "gray-0", // texte sur le bouton noir
+  "text": "gray-1000",          // texte principal
+  "text-muted": "gray-600",     // petit texte gris
+  "surface": "gray-0",          // fond de page
+  "surface-alt": "gray-100",    // fond du champ e-mail
+  "border": "gray-200",         // ligne de séparation
+);
+
+// Thème sombre : les mêmes rôles, d'autres primitifs
+$colors-dark: (
+  "primary": "gray-0",
+  "primary-contrast": "gray-1000",
+  "text": "gray-50",
+  "text-muted": "gray-400",
+  "surface": "gray-900",
+  "surface-alt": "gray-800",
+  "border": "gray-600",
+);

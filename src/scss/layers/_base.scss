@@ -1,12 +1,22 @@
 @layer base {
-  @font-face {
-    font-family: Outfit;
-    src: url("../assets/fonts/outfit-latin.woff2") format("woff2");
-    font-weight: 100 900;
-    font-display: swap;
-  }
+ @font-face {
+  font-family: Arimo;
+  src: url("../assets/fonts/arimo-regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Arimo;
+  src: url("../assets/fonts/arimo-bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
 
   body {
+    min-block-size: 100vh;
     font-family: var(--font-family);
     font-size: var(--font-size-m);
     line-height: 1.6;
@@ -28,7 +38,16 @@
     font-size: var(--font-size-l);
   }
 
+  h3 {
+    font-size: var(--font-size-m);
+  }
+
   a {
     color: var(--color-primary);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-text);
+    outline-offset: var(--space-2xs);
   }
 }

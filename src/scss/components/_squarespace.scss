@@ -1,0 +1,136 @@
+
+/* PRESENTATION PRINCIPALE */
+
+.circle-presentation {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(48px, 10.7vw, 106px);
+
+  padding: 40px 29px;
+  max-width: 1440px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+/* COLONNE INFORMATIONS */
+
+.circle-information {
+  min-width: 0;
+  max-width: 650px;
+}
+
+/* TITRE */
+
+.circle-title {
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1;
+  margin: 0 0 12px;
+}
+
+/* SOUS-TITRE */
+
+.circle-subtitle {
+  font-size: 14px;
+  line-height: 1.4;
+  margin: 0;
+}
+
+/* DESCRIPTION */
+
+.circle-description {
+  font-size: 13px;
+  line-height: 1.5;
+  margin-top: 40px;
+  margin-bottom: 10px;
+}
+
+/* FORMULAIRE */
+
+.circle-email-form {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 46px;
+  padding: 0 15px;
+  box-sizing: border-box;
+  background: #eeeeee;
+}
+
+.circle-email-input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 12px;
+}
+
+.circle-email-button {
+  border: none;
+  background: transparent;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* CONFIDENTIALITE */
+
+.circle-privacy-text {
+  margin-top: 28px;
+  color: #777;
+  font-size: 10px;
+  line-height: 1.4;
+}
+
+/* SEPARATEUR */
+
+.circle-separator {
+  margin-top: 40px;
+  border: none;
+  border-top: 1px solid #eee;
+}
+
+/* ELIGIBILITE */
+
+.circle-eligibility-text {
+  margin-top: 40px;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.circle-eligibility-text a {
+  color: #000;
+  text-decoration: underline;
+}
+
+/* IMAGE */
+
+.circle-image-container {
+  width: 100%;
+}
+
+.circle-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 414 / 469;
+  object-fit: cover;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .circle-presentation {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 25px 20px;
+  }
+
+  .circle-title {
+    font-size: 42px;
+  }
+
+  .circle-image {
+    height: auto;
+  }
+}

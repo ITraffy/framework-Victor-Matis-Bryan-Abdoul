@@ -1,0 +1,31 @@
+@use "../abstracts" as *;
+
+@layer components {
+  .quantity {
+    display: grid;
+    gap: var(--space-2xs);
+    justify-items: start;
+
+    &__label {
+      font-weight: 600;
+      color: var(--color-text);
+    }
+
+    &__input {
+      inline-size: 5rem;
+      min-block-size: 2.75rem;
+      padding: var(--space-xs) var(--space-s);
+      border: 2px solid var(--color-border);
+      border-radius: var(--radius-m);
+      background: var(--color-surface);
+      color: var(--color-text);
+      font: inherit;
+
+      @include focus-ring;
+
+      &:hover {
+        border-color: var(--color-primary);
+      }
+    }
+  }
+}

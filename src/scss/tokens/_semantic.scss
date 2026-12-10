@@ -1,0 +1,63 @@
+@use "primitives" as p;
+
+// Alias fonctionnels : choix de framework, pas des styles Figma.
+@layer tokens {
+  :root {
+    @each $name, $value in p.$colors {
+      --color-#{$name}: #{$value};
+    }
+
+    @each $name, $value in p.$spaces {
+      --space-#{$name}: #{$value};
+    }
+
+    @each $name, $value in p.$font-sizes {
+      --font-size-#{$name}: #{$value};
+    }
+
+    @each $name, $value in p.$radius {
+      --radius-#{$name}: #{$value};
+    }
+
+    @each $name, $value in p.$font-weights {
+      --font-weight-#{$name}: #{$value};
+    }
+
+    @each $name, $value in p.$line-heights {
+      --line-height-#{$name}: #{$value};
+    }
+
+    @each $name, $value in p.$letter-spacings {
+      --letter-spacing-#{$name}: #{$value};
+    }
+
+    @each $name, $value in p.$border-widths {
+      --border-width-#{$name}: #{$value};
+    }
+
+    // Outfit est déjà auto-hébergée dans le template.
+    --font-family: "Arimo", arial, sans-serif;
+    --color-primary: var(--color-black);
+    --color-primary-contrast: var(--color-white);
+    --color-text: var(--color-black);
+    --color-text-muted: var(--color-gray-700);
+    --color-surface: var(--color-white);
+    --color-surface-alt: var(--color-gray-100);
+    --color-border: var(--color-gray-300);
+    --color-accent: var(--color-blue);
+    --color-accent-text: var(--color-black);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --color-primary: var(--color-white);
+      --color-primary-contrast: var(--color-black);
+      --color-text: var(--color-white);
+      --color-text-muted: var(--color-gray-300);
+      --color-surface: var(--color-black);
+      --color-surface-alt: var(--color-gray-900);
+      --color-border: var(--color-gray-700);
+      --color-accent: var(--color-blue);
+    }
+  }
+}
