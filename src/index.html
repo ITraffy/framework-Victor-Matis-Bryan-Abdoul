@@ -20,6 +20,27 @@
       <h1>Page d'accueil</h1>
       <p>Remplacez ce contenu par la première page de votre maquette.</p>
       <p><a class="button" href="style-guide.html">Voir le guide de style</a></p>
+
+      <section class="stack" aria-labelledby="test-composants-title">
+        <h2 id="test-composants-title">Test des nouveaux composants</h2>
+
+        <div class="size-select">
+          <label class="size-select__label" for="test-size">Size:</label>
+          <select class="size-select__control" id="test-size" name="size">
+            <option value="" selected disabled>Select Size</option>
+            <option value="xs">XS</option>
+            <option value="s">S</option>
+            <option value="m">M</option>
+            <option value="l">L</option>
+            <option value="xl">XL</option>
+          </select>
+        </div>
+
+        <div class="quantity">
+          <label class="quantity__label" for="test-qty">Quantité</label>
+          <input class="quantity__input" id="test-qty" name="test-qty" type="number" min="1" value="1">
+        </div>
+      </section>
     </main>
     <footer class="container">
       <p>Maquette : « Titre » par Auteur, Figma Community, CC BY 4.0.</p>
