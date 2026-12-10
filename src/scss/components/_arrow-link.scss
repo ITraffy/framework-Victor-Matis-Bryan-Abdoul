@@ -1,0 +1,17 @@
+@use "../abstracts/tools" as *;
+
+// Lien en majuscules suivi d'une flèche
+@layer components {
+  .arrow-link {
+    color: var(--color-text);
+    text-transform: uppercase;
+    white-space: nowrap;
+
+    @include focus-ring;
+  }
+
+  // La flèche est décorative : rien à lire ("")
+  .arrow-link::after {
+    content: " →" / "";
+  }
+}

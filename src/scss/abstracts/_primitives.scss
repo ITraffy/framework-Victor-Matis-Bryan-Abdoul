@@ -1,0 +1,46 @@
+// Primitifs : les valeurs brutes relevées dans la maquette.
+
+// Couleurs en oklch : du blanc (0) au noir (1000)
+$palette: (
+  "gray-0": oklch(100% 0 0deg),
+  "gray-50": oklch(97.5% 0 0deg),
+  "gray-100": oklch(94.5% 0 0deg),
+  "gray-200": oklch(91.5% 0 0deg),
+  "gray-400": oklch(70% 0 0deg),
+  "gray-600": oklch(48% 0 0deg),
+  "gray-800": oklch(28% 0 0deg),
+  "gray-900": oklch(20% 0 0deg),
+  "gray-1000": oklch(0% 0 0deg),
+);
+
+// Espacements, de 4 px à 96 px
+$spaces: (
+  "2xs": 0.25rem,
+  "xs": 0.5rem,
+  "s": 0.75rem,
+  "m": 1rem,
+  "l": 1.5rem,
+  "xl": 2.5rem,
+  "2xl": 4rem,
+  "3xl": 6rem,
+);
+
+// Tailles de texte fluides : minimum, valeur préférée, maximum
+$font-sizes: (
+  "s": clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem),
+  "m": clamp(1rem, 0.95rem + 0.25vw, 1.125rem),
+  "l": clamp(1.25rem, 1.1rem + 0.6vw, 1.6rem),
+  "xl": clamp(2.5rem, 1.6rem + 4vw, 4.5rem),
+);
+
+// Rayons : la maquette n'a que des angles droits
+$radius: (
+  "s": 0,
+  "m": 0,
+  "l": 0,
+);
+
+// Police : Inter, proche de l'Helvetica de la maquette
+$font-families: (
+  "sans": ("Inter", "Helvetica Neue", arial, sans-serif),
+);

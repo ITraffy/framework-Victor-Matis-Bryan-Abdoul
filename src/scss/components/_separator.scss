@@ -1,0 +1,7 @@
+// Ligne de séparation fine
+@layer components {
+  .separator {
+    border: 0;
+    border-block-start: 1px solid var(--color-border);
+  }
+}

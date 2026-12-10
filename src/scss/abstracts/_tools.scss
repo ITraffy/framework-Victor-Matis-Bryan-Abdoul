@@ -1,0 +1,38 @@
+@use "sass:map";
+@use "sass:math";
+
+// Fonction : calcule une valeur et la renvoie avec @return.
+// rem(24px) donne 1.5rem (1rem = 16 px par défaut).
+@function rem($pixels) {
+  @return math.div($pixels, 16px) * 1rem;
+}
+
+// Points de rupture : un nom associé à une largeur.
+// "m" (768 px) : la page Circle passe de une à deux colonnes.
+$breakpoints: (
+  "s": rem(480px),
+  "m": rem(768px),
+  "l": rem(1024px),
+  "xl": rem(1280px),
+);
+
+// Mixin : insère des déclarations là où on l'inclut.
+// @content est remplacé par le bloc écrit entre accolades
+// à l'appel : @include from("m") { … }
+@mixin from($name) {
+  @if not map.has-key($breakpoints, $name) {
+    @error "Point de rupture inconnu : #{$name}";
+  }
+
+  @media (width >= map.get($breakpoints, $name)) {
+    @content;
+  }
+}
+
+// Anneau de focus commun à tous les éléments interactifs
+@mixin focus-ring {
+  &:focus-visible {
+    outline: 3px solid var(--color-primary);
+    outline-offset: 3px;
+  }
+}
