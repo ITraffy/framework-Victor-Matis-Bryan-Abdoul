@@ -21,33 +21,29 @@
       <nav aria-label="Menu principal">
         <ul class="menu">
           <li>
-            <button
-              type="button"
-              aria-expanded="false"
-              aria-controls="sous-products"
-            >
-              Products <span class="chevron" aria-hidden="true"></span>
-            </button>
-            <ul id="sous-products" class="sous-menu" hidden>
-              <li><a href="/produit-1">Produit 1</a></li>
-              <li><a href="/produit-2">Produit 2</a></li>
-            </ul>
+            <details name="header-menu">
+              <summary>
+                Products <span class="chevron" aria-hidden="true"></span>
+              </summary>
+              <ul class="sous-menu">
+                <li><a href="/produit-1">Produit 1</a></li>
+                <li><a href="/produit-2">Produit 2</a></li>
+              </ul>
+            </details>
           </li>
 
           <li><a href="/templates">Templates</a></li>
 
           <li>
-            <button
-              type="button"
-              aria-expanded="false"
-              aria-controls="sous-resources"
-            >
-              Resources <span class="chevron" aria-hidden="true"></span>
-            </button>
-            <ul id="sous-resources" class="sous-menu" hidden>
-              <li><a href="/blog">Blog</a></li>
-              <li><a href="/aide">Aide</a></li>
-            </ul>
+            <details name="header-menu">
+              <summary>
+                Resources <span class="chevron" aria-hidden="true"></span>
+              </summary>
+              <ul class="sous-menu">
+                <li><a href="/blog">Blog</a></li>
+                <li><a href="/aide">Aide</a></li>
+              </ul>
+            </details>
           </li>
         </ul>
       </nav>
