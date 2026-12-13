@@ -1,49 +1,73 @@
 <!doctype html>
-<html lang="fr">
+<html lang="en">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Accueil – Nom du site</title>
-    <meta name="description" content="Page d'accueil intégrée à partir de la maquette.">
+    <title>Squarespace – Ecommerce</title>
+    <meta name="description" content="Ecommerce page of the Squarespace website templates: sell products, manage your online store and connect commerce tools.">
+    <!-- IMPORTANT : remplace cette ligne par le(s) <link rel="stylesheet"> et
+         le chargement des polices exactement comme dans index.html -->
     <link rel="stylesheet" href="css/main.css">
-    <script type="module" src="js/main.js"></script>
   </head>
   <body>
-    <a class="visually-hidden" href="#content">Aller au contenu</a>
-    <header class="container">
-      <nav aria-label="Navigation principale">
-        <a href="index.html">Accueil</a>
-        <a href="style-guide.html">Guide de style</a>
+    <a href="#contenu">Skip to content</a>
+
+    <header class="header">
+      <a class="logo" href="indexecommerce.html">
+        <img
+          src="assets/img/squarespace-logo-horizontal-black.svg"
+          alt="Squarespace, back to home"
+          width="208"
+          height="28"
+        >
+      </a>
+
+      <nav aria-label="Main navigation">
+        <ul class="menu">
+          <li>
+            <details>
+              <summary>Products <span class="chevron" aria-hidden="true"></span></summary>
+              <ul class="sous-menu">
+                <li><a href="ecommerce-website.html">Online store</a></li>
+                <li><a href="#">Websites</a></li>
+                <li><a href="#">Domains</a></li>
+              </ul>
+            </details>
+          </li>
+          <li><a href="#">Templates</a></li>
+          <li>
+            <details>
+              <summary>Resources <span class="chevron" aria-hidden="true"></span></summary>
+              <ul class="sous-menu">
+                <li><a href="#">Help center</a></li>
+                <li><a href="#">Webinars</a></li>
+              </ul>
+            </details>
+          </li>
+        </ul>
       </nav>
+
+      <div class="buttons">
+        <a class="button button--light" href="#">Log in</a>
+        <a class="button button--dark" href="#">Get started</a>
+      </div>
     </header>
-    <main id="content" class="container stack">
-      <h1>Page d'accueil</h1>
-      <p>Remplacez ce contenu par la première page de votre maquette.</p>
-      <p><a class="button" href="style-guide.html">Voir le guide de style</a></p>
 
-      <section class="stack" aria-labelledby="test-composants-title">
-        <h2 id="test-composants-title">Test des nouveaux composants</h2>
-
-        <div class="size-select">
-          <label class="size-select__label" for="test-size">Size:</label>
-          <select class="size-select__control" id="test-size" name="size">
-            <option value="" selected disabled>Select Size</option>
-            <option value="xs">XS</option>
-            <option value="s">S</option>
-            <option value="m">M</option>
-            <option value="l">L</option>
-            <option value="xl">XL</option>
-          </select>
-        </div>
-
-        <div class="quantity">
-          <label class="quantity__label" for="test-qty">Quantité</label>
-          <input class="quantity__input" id="test-qty" name="test-qty" type="number" min="1" value="1">
-        </div>
-      </section>
+    <main id="contenu">
+      <h1>Ecommerce</h1>
+      <p>
+        Everything you need to sell online: a product page, order and shipping
+        management, and connected commerce tools.
+      </p>
+      <a class="button" href="ecommerce-website.html">Discover the ecommerce page</a>
     </main>
-    <footer class="container">
-      <p>Maquette : « Titre » par Auteur, Figma Community, CC BY 4.0.</p>
+
+    <footer>
+      <p>
+        Design: “<a href="https://www.figma.com/design/cNixJbKWLwPqGAayqToDdk/Website-Templates---Squarespace--Community-">Website Templates – Squarespace</a>”
+        by StarDesign, licensed under
+        <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+      </p>
     </footer>
   </body>
 </html>
