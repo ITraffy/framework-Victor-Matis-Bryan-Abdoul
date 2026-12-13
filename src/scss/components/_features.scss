@@ -20,6 +20,11 @@
   .features__item {
     max-inline-size: 26rem;
   }
+  .features__title--huge {
+    font-size: var(--font-size-3xl);
+    font-weight: 400;
+    line-height: 1;
+  }
 
   // Variante columns : titre au-dessus, avantages en colonnes
   .features--columns .features__title {

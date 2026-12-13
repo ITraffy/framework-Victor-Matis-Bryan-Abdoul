@@ -1,47 +1,100 @@
 <!doctype html>
-<html lang="fr">
+<html lang="en">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Accueil – Nom du site</title>
-    <meta name="description" content="Page d'accueil intégrée à partir de la maquette.">
+    <title>Squarespace Circle</title>
+    <meta name="description" content="Squarespace Circle, the partner program for creative professionals.">
+    <link rel="preload" href="assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="css/main.css">
     <script type="module" src="js/main.js"></script>
   </head>
+
   <body>
-    <a class="visually-hidden" href="#content">Aller au contenu</a>
+    <!-- Lien d'évitement : visible seulement au clavier -->
+    <a class="skip-link" href="#content">Skip to content</a>
+
+    <!-- Navigation (faite par les collègues) -->
     <header class="container">
-      <nav aria-label="Navigation principale">
-        <a href="index.html">Accueil</a>
-        <a href="style-guide.html">Guide de style</a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="style-guide.html">Style guide</a>
       </nav>
     </header>
-    <main id="content" class="container stack">
-      <h1>Page d'accueil</h1>
-      <p>Remplacez ce contenu par la première page de votre maquette.</p>
-      <p><a class="button" href="style-guide.html">Voir le guide de style</a></p>
 
-      <section class="stack" aria-labelledby="test-composants-title">
-        <h2 id="test-composants-title">Test des nouveaux composants</h2>
+    <main id="content">
 
-        <div class="size-select">
-          <label class="size-select__label" for="test-size">Size:</label>
-          <select class="size-select__control" id="test-size" name="size">
-            <option value="" selected disabled>Select Size</option>
-            <option value="xs">XS</option>
-            <option value="s">S</option>
-            <option value="m">M</option>
-            <option value="l">L</option>
-            <option value="xl">XL</option>
-          </select>
-        </div>
+      <div class="container">
 
-        <div class="quantity">
-          <label class="quantity__label" for="test-qty">Quantité</label>
-          <input class="quantity__input" id="test-qty" name="test-qty" type="number" min="1" value="1">
+        <!-- Bloc de présentation : texte à gauche, photo à droite -->
+        <section class="presentation" aria-labelledby="presentation-title">
+
+          <div class="presentation__text stack stack--large">
+
+            <div class="stack">
+              <h1 class="presentation__title" id="presentation-title">Squarespace<br>Circle</h1>
+              <p class="presentation__subtitle">Squarespace’s partner program for creative professionals.</p>
+            </div>
+
+            <div class="stack">
+              <p>Build or contribute to three Squarespace websites to join. Enter your email, and we’ll notify you once you’re eligible.</p>
+
+              <form class="email-form">
+                <label class="visually-hidden" for="email">Your email address</label>
+                <input class="email-form__input" id="email" name="email" type="email" autocomplete="email" placeholder="email@example.com" required>
+                <button class="email-form__button" type="submit">
+                  <span class="visually-hidden">Submit email</span>
+                  <span aria-hidden="true">→</span>
+                </button>
+              </form>
+
+              <p class="small-text">By entering your email, you indicate that you have read and understood our <a href="https://www.squarespace.com/privacy">Privacy Policy</a> and agree to receive marketing from Squarespace.</p>
+            </div>
+
+            <hr class="separator">
+
+            <p>If you have three active Squarespace websites, you’re eligible to <a class="arrow-link" href="https://www.squarespace.com/circle">Join Circle today</a></p>
+
+          </div>
+
+          <!-- Photo : AVIF, sinon WebP ; le navigateur choisit la taille -->
+          <picture>
+            <source type="image/avif" srcset="assets/img/circle-640.avif 640w, assets/img/circle-1280.avif 1280w" sizes="(width >= 48rem) 42vw, 100vw">
+            <source type="image/webp" srcset="assets/img/circle-640.webp 640w, assets/img/circle-1280.webp 1280w" sizes="(width >= 48rem) 42vw, 100vw">
+            <img class="presentation__image" src="assets/img/circle-1280.webp" alt="A creative professional sitting in a leather armchair, typing on a laptop." width="1280" height="1450">
+          </picture>
+
+        </section>
+
+      </div>
+
+      <!-- Bande beige : titre à gauche, 3 avantages à droite -->
+      <section class="band" aria-labelledby="features-title">
+        <div class="container">
+          <div class="features">
+
+            <h2 class="features__title" id="features-title">Circle helps you grow your web design business</h2>
+
+            <ul class="features__list stack stack--large">
+              <li class="features__item stack stack--small">
+                <h3>Get paid for new clients</h3>
+                <p>Earn commissions for bringing new clients to Squarespace. <a href="https://www.squarespace.com/terms-of-service">Terms apply</a>.</p>
+              </li>
+              <li class="features__item stack stack--small">
+                <h3>Save on new subscriptions</h3>
+                <p>Receive 20% off on every new annual subscription—for you and your clients.</p>
+              </li>
+              <li class="features__item stack stack--small">
+                <h3>Extend your website trials</h3>
+                <p>Enjoy free, extended six-month trials to fine-tune your clients’ websites.</p>
+              </li>
+            </ul>
+
+          </div>
         </div>
       </section>
-            <!-- Section blanche : titre au-dessus, 3 avantages en colonnes -->
+
+      <!-- Section blanche : titre au-dessus, 3 avantages en colonnes -->
       <div class="container">
         <section class="features features--columns" aria-labelledby="presence-title">
 
@@ -64,9 +117,109 @@
 
         </section>
       </div>
+
+      <!-- FAQ : grand titre à gauche, accordéon à droite -->
+      <div class="container">
+        <section class="features" aria-labelledby="faq-title">
+
+          <h2 class="features__title features__title--huge" id="faq-title">FAQ</h2>
+
+          <div class="accordion">
+            <div class="accordion__item">
+              <h3 class="accordion__heading">
+                <button class="accordion__button" type="button" aria-expanded="true" aria-controls="faq-1">
+                  How do I know if I’m eligible for Circle?
+                  <span class="accordion__icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="accordion__panel stack stack--small" id="faq-1">
+                  <p>Circle membership is open to customers who build or contribute to at least three active Squarespace sites. At the time you sign up for Circle, all three sites need to be on active billing plans. You’ll also need to be either an owner or a contributor with one of the following <a href="https://support.squarespace.com/">permissions</a>:</p>
+                  <ul>
+                    <li>Administrator</li>
+                    <li>Billing</li>
+                    <li>Website Editor</li>
+                    <li>Analytics</li>
+                    <li>Store Manager</li>
+                    <li>Email Campaigns Editor</li>
+                    <li>Scheduling Administrator</li>
+                    <li>Scheduling View and Edit</li>
+                  </ul>
+              </div>
+            </div>
+
+            <div class="accordion__item">
+              <h3 class="accordion__heading">
+                <button class="accordion__button" type="button" aria-expanded="false" aria-controls="faq-2">
+                  Is Circle free to join?
+                  <span class="accordion__icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="accordion__panel stack stack--small" id="faq-2">
+                  <p>Yes. Joining Circle costs nothing: you only need three active Squarespace websites.</p>
+              </div>
+            </div>
+
+            <div class="accordion__item">
+              <h3 class="accordion__heading">
+                <button class="accordion__button" type="button" aria-expanded="false" aria-controls="faq-3">
+                  What benefits do I get when I join Circle?
+                  <span class="accordion__icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="accordion__panel stack stack--small" id="faq-3">
+                  <p>Members earn commissions on new clients, save 20% on new annual subscriptions and get extended six-month website trials.</p>
+              </div>
+            </div>
+
+            <div class="accordion__item">
+              <h3 class="accordion__heading">
+                <button class="accordion__button" type="button" aria-expanded="false" aria-controls="faq-4">
+                  How do I activate Circle benefits?
+                  <span class="accordion__icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="accordion__panel stack stack--small" id="faq-4">
+                  <p>Once your application is approved, your benefits are activated automatically in your Squarespace account.</p>
+              </div>
+            </div>
+
+            <div class="accordion__item">
+              <h3 class="accordion__heading">
+                <button class="accordion__button" type="button" aria-expanded="false" aria-controls="faq-5">
+                  How is Circle different from the Affiliate Program?
+                  <span class="accordion__icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="accordion__panel stack stack--small" id="faq-5">
+                  <p>Circle is built for designers who create websites for clients, while the Affiliate Program rewards anyone who refers new customers.</p>
+              </div>
+            </div>
+
+            <div class="accordion__item">
+              <h3 class="accordion__heading">
+                <button class="accordion__button" type="button" aria-expanded="false" aria-controls="faq-6">
+                  How can I hire a Squarespace Expert?
+                  <span class="accordion__icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="accordion__panel stack stack--small" id="faq-6">
+                  <p>Browse the Squarespace Marketplace to find an Expert who matches your project and budget.</p>
+              </div>
+            </div>
+
+          </div>
+
+        </section>
+      </div>
+
     </main>
+
+    <!-- Pied de page : cite la maquette (obligatoire) -->
     <footer class="container">
-      <p>Maquette : « Titre » par Auteur, Figma Community, CC BY 4.0.</p>
+      <p class="small-text">
+        Design: <a href="https://www.figma.com/design/vJPb5vfxKYHsX7fkMezk2P/Website-Templates---Squarespace--Community-">“Website Templates - Squarespace (Community)”</a>
+        by AUTEUR, Figma Community, licence <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+      </p>
     </footer>
   </body>
 </html>

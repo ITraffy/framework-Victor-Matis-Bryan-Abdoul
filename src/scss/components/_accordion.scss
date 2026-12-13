@@ -1,0 +1,49 @@
+@use "../abstracts/tools" as *;
+
+// Accordéon : des questions qui s'ouvrent et se ferment.
+@layer components {
+  // Une ligne fine sous chaque question
+  .accordion__item {
+    border-block-end: 1px solid var(--color-border);
+  }
+
+  .accordion__heading {
+    font-size: var(--font-size-l);
+    font-weight: 700;
+  }
+
+  // Le bouton prend toute la largeur : question à gauche, icône à droite
+  .accordion__button {
+    display: flex;
+    gap: var(--space-m);
+    align-items: center;
+    justify-content: space-between;
+    inline-size: 100%;
+    padding: var(--space-l) 0;
+    border: 0;
+    color: inherit;
+    font-weight: inherit;
+    text-align: start;
+    background: transparent;
+    cursor: pointer;
+
+    @include focus-ring;
+  }
+
+  // Icône : + fermé, − ouvert
+  .accordion__icon::before {
+    content: "+";
+  }
+
+  .accordion__button[aria-expanded="true"] .accordion__icon::before {
+    content: "−";
+  }
+
+  .accordion__panel {
+    padding-block-end: var(--space-l);
+  }
+
+  .accordion__panel ul {
+    padding-inline-start: var(--space-l);
+  }
+}
