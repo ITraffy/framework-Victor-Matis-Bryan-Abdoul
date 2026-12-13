@@ -5,14 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Ecommerce – Squarespace</title>
     <meta name="description" content="All you need to power your ecommerce website: sell products, manage your online store and connect commerce tools.">
-    <!-- IMPORTANT : remplace cette ligne par le(s) <link rel="stylesheet"> et
-         le chargement des polices exactement comme dans index.html -->
     <link rel="stylesheet" href="css/main.css">
+    <script type="module" src="js/main.js"></script>
   </head>
   <body>
-    <a href="#contenu">Skip to content</a>
+    <a class="visually-hidden" href="#contenu">Skip to content</a>
 
-    <header class="header">
+    <header class="header showcase-header">
       <a class="logo" href="indexecommerce.html">
         <img
           src="assets/img/squarespace-logo-horizontal-black.svg"
@@ -55,39 +54,41 @@
 
     <main id="contenu">
       <!-- BLOC 1 : hero -->
-      <section aria-labelledby="hero-title">
+      <section class="showcase showcase--dark showcase--hero" aria-labelledby="hero-title">
         <img
-          src="assets/img/ecommerce-hero-flowers.avif"
-          alt="Pink orchid flowers on a dark background"
-          width="520"
-          height="282"
-          fetchpriority="high"
-        >
-        <img
+          class="showcase__pots"
           src="assets/img/ecommerce-hero.avif"
-          alt="Pink pots with plants on dark stone pedestals"
+          alt=""
           width="1180"
           height="235"
-          loading="lazy"
+        >
+        <img
+          class="showcase__flowers"
+          src="assets/img/ecommerce-hero-flowers.avif"
+          alt=""
+          width="520"
+          height="282"
         >
 
-        <p>Sell anything</p>
-        <h1 id="hero-title">All you need to power your ecommerce website</h1>
-        <p>
-          Whether you’re just getting started or are an established brand, our
-          powerful platform helps your business grow.
-        </p>
-        <a class="button" href="#">Get started</a>
+        <div class="showcase__body">
+          <p class="showcase__eyebrow">Sell anything</p>
+          <h1 class="showcase__title" id="hero-title">All you need to power your ecommerce website</h1>
+          <p class="showcase__text">
+            Whether you’re just getting started or are an established brand, our
+            powerful platform helps your business grow.
+          </p>
+          <a class="button" href="#">Get started</a>
+        </div>
 
-        <figure>
+        <figure class="showcase__product">
           <img
+            class="showcase__product-image"
             src="assets/img/ecommerce-orchid.avif"
             alt="An orchid in a pink round pot against a dark background"
             width="688"
             height="694"
-            loading="lazy"
           >
-          <figcaption>
+          <figcaption class="showcase__product-details">
             <p>Shop &gt; Orchid</p>
             <p>$45.00</p>
             <p>Orchid</p>
@@ -115,17 +116,10 @@
       </section>
 
       <!-- BLOC 2 : Manage your online store -->
-      <section aria-labelledby="store-title">
-        <img
-          src="assets/img/ecommerce-store-bg.avif"
-          alt="Dried branch and smooth pebble on a beige background"
-          width="248"
-          height="1144"
-          loading="lazy"
-        >
-
-        <figure>
+      <section class="showcase showcase--light showcase--store" aria-labelledby="store-title">
+        <figure class="showcase__card">
           <img
+            class="showcase__card-image"
             src="assets/img/ecommerce-shipping-label.avif"
             alt="Shipping label confirmation: USPS Priority Mail $8.50, tax $0.80, total paid $9.30, with Return to shipping and Print label buttons"
             width="508"
@@ -134,37 +128,43 @@
           >
         </figure>
 
-        <h2 id="store-title">Manage your online store</h2>
-        <p>
-          Handle shipping and fulfillment, taxes, payments and more, all in one place.
-        </p>
-        <a class="button button--ghost" href="#">Learn more</a>
+        <div class="showcase__body">
+          <h2 class="showcase__title" id="store-title">Manage your online store</h2>
+          <p class="showcase__text">
+            Handle shipping and fulfillment, taxes, payments and more, all in one place.
+          </p>
+          <a class="button button--ghost" href="#">Learn more</a>
 
-        <ol>
-          <li>Flexible shipping options, including flat-rate, weight-based, and real-time shipping rates.</li>
-          <li>Simple payment and checkout options for your customers.</li>
-          <li>Straightforward tax tools make compliance easy.</li>
-          <li>Effortlessly manage your orders and engage with your customers.</li>
-        </ol>
+          <ol class="showcase__list">
+            <li>Flexible shipping options, including flat-rate, weight-based, and real-time shipping rates.</li>
+            <li>Simple payment and checkout options for your customers.</li>
+            <li>Straightforward tax tools make compliance easy.</li>
+            <li>Effortlessly manage your orders and engage with your customers.</li>
+          </ol>
+        </div>
       </section>
 
       <!-- BLOC 3 : Connected commerce tools -->
-      <section aria-labelledby="tools-title">
-        <h2 id="tools-title">Connected commerce tools</h2>
-        <p>
-          Run — and grow — your business by taking advantage of the best-in-class
-          commerce integrations available on your Squarespace website.
-        </p>
-        <a class="button button--ghost" href="#">Learn more</a>
+      <section class="showcase showcase--light showcase--tools" aria-labelledby="tools-title">
+        <div class="showcase__body">
+          <h2 class="showcase__title" id="tools-title">Connected commerce tools</h2>
+          <p class="showcase__text">
+            Run — and grow — your business by taking advantage of the best-in-class
+            commerce integrations available on your Squarespace website.
+          </p>
+          <a class="button button--ghost" href="#">Learn more</a>
+        </div>
 
-        <ul>
-          <li><img src="assets/img/ecommerce-logo-xero.png" alt="Xero" width="180" height="180" loading="lazy"></li>
-          <li><img src="assets/img/ecommerce-logo-fedex.png" alt="FedEx" width="300" height="108" loading="lazy"></li>
-          <li><img src="assets/img/ecommerce-logo-printful.png" alt="Printful" width="400" height="68" loading="lazy"></li>
-          <li><img src="assets/img/ecommerce-logo-taxjar.png" alt="TaxJar" width="364" height="116" loading="lazy"></li>
-          <li><img src="assets/img/ecommerce-logo-afterpay.png" alt="Afterpay" width="368" height="92" loading="lazy"></li>
-          <li><img src="assets/img/ecommerce-logo-google.png" alt="Google" width="144" height="148" loading="lazy"></li>
-        </ul>
+        <div class="showcase__logos">
+          <ul class="showcase__logo-list">
+            <li><img class="showcase__logo" src="assets/img/ecommerce-logo-xero.png" alt="Xero" width="180" height="180" loading="lazy"></li>
+            <li><img class="showcase__logo" src="assets/img/ecommerce-logo-fedex.png" alt="FedEx" width="300" height="108" loading="lazy"></li>
+            <li><img class="showcase__logo" src="assets/img/ecommerce-logo-printful.png" alt="Printful" width="400" height="68" loading="lazy"></li>
+            <li><img class="showcase__logo" src="assets/img/ecommerce-logo-taxjar.png" alt="TaxJar" width="364" height="116" loading="lazy"></li>
+            <li><img class="showcase__logo" src="assets/img/ecommerce-logo-afterpay.png" alt="Afterpay" width="368" height="92" loading="lazy"></li>
+            <li><img class="showcase__logo" src="assets/img/ecommerce-logo-google.png" alt="Google" width="144" height="148" loading="lazy"></li>
+          </ul>
+        </div>
       </section>
     </main>
 

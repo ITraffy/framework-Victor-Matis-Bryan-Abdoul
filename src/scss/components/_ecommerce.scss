@@ -1,0 +1,270 @@
+// Mise en forme de la page ecommerce-website.html.
+// Uniquement des tokens du framework : pas de couleur ni d'espacement en dur.
+@layer components {
+  // Header sombre, comme sur le hero de la maquette
+  .header.showcase-header {
+    background: var(--color-black);
+    color: var(--color-white);
+
+    .logo img,
+    .chevron {
+      filter: invert(1);
+    }
+
+    .sous-menu {
+      background: var(--color-black);
+      box-shadow: 0 8px 24px color-mix(in oklch, var(--color-white) 15%, transparent);
+    }
+
+    .buttons .button {
+      text-transform: uppercase;
+    }
+
+    .button--light {
+      color: var(--color-white);
+    }
+
+    .button--dark {
+      background: var(--color-white);
+      color: var(--color-black);
+    }
+  }
+
+  .showcase {
+    --showcase-rose: color-mix(in oklch, var(--color-orange) 15%, var(--color-white));
+    --showcase-tan: color-mix(
+      in oklab,
+      color-mix(in oklab, var(--color-orange) 25%, var(--color-beige)) 70%,
+      var(--color-gray-500)
+    );
+
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    gap: var(--space-xl);
+    align-items: center;
+    padding: var(--space-2xl) var(--space-m);
+    overflow: hidden;
+    background: var(--color-surface);
+    color: var(--color-text);
+
+    @media (width >= 48rem) {
+      padding-inline: var(--space-xl);
+    }
+
+    @media (width >= 64rem) {
+      padding-block: var(--space-120);
+    }
+
+    // Zone toujours sombre, quel que soit le thème du système
+    &--dark {
+      --color-primary: var(--color-white);
+      --color-primary-contrast: var(--color-black);
+      --color-text: var(--color-white);
+      --color-surface: var(--color-black);
+    }
+
+    // Zone toujours claire
+    &--light {
+      --color-primary: var(--color-black);
+      --color-primary-contrast: var(--color-white);
+      --color-text: var(--color-black);
+      --color-surface: var(--color-white);
+    }
+
+    &--hero {
+      @media (width >= 64rem) {
+        grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+      }
+    }
+
+    // Texte noir sur fond sable : contraste AA respecté
+    &--store {
+      background: var(--showcase-tan);
+
+      @media (width >= 64rem) {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    &--tools {
+      justify-items: center;
+      text-align: center;
+    }
+
+    // Images décoratives du hero, derrière le contenu
+    &__pots {
+      position: absolute;
+      inset-block-end: 0;
+      inset-inline: 0;
+      z-index: -1;
+      inline-size: 100%;
+      block-size: auto;
+    }
+
+    &__flowers {
+      display: none;
+      position: absolute;
+      inset-block-start: 0;
+      inset-inline-start: 50%;
+      z-index: -1;
+      inline-size: 22%;
+      block-size: auto;
+
+      @media (width >= 64rem) {
+        display: block;
+      }
+    }
+
+    &__body {
+      display: grid;
+      justify-items: start;
+      gap: var(--space-m);
+      max-inline-size: 36rem;
+
+      > * {
+        margin: 0;
+      }
+    }
+
+    &--tools &__body {
+      justify-items: center;
+    }
+
+    &__eyebrow {
+      font-size: var(--font-size-18);
+      text-transform: uppercase;
+    }
+
+    &__title {
+      font-size: var(--font-size-xl);
+      font-weight: var(--font-weight-bold);
+      line-height: var(--line-height-large);
+      letter-spacing: var(--letter-spacing-body);
+    }
+
+    &__text {
+      font-size: var(--font-size-22);
+      font-weight: var(--font-weight-bold);
+      line-height: var(--line-height-body);
+    }
+
+    &__list {
+      display: grid;
+      gap: var(--space-m);
+      padding-inline-start: var(--space-l);
+      font-size: var(--font-size-m);
+    }
+
+    // Boutons carrés comme dans la maquette
+    .button {
+      border-radius: var(--radius-none);
+      font-weight: var(--font-weight-regular);
+      text-transform: uppercase;
+    }
+
+    // « Learn more » : simple lien souligné
+    .button--ghost {
+      padding: 0;
+      border: 0;
+      font-size: var(--font-size-s);
+      text-decoration: underline;
+      text-underline-offset: 0.3em;
+
+      &:hover {
+        background: transparent;
+        text-decoration-thickness: var(--border-width-focus);
+      }
+    }
+
+    // Fiche produit du hero : toujours claire
+    &__product {
+      --color-primary: var(--color-gray-900);
+      --color-primary-contrast: var(--color-white);
+      --color-text: var(--color-black);
+      --color-surface: var(--color-white);
+      --color-border: var(--color-gray-300);
+
+      display: grid;
+      gap: var(--space-l);
+      margin: 0;
+      padding: var(--space-l);
+      background: var(--showcase-rose);
+      color: var(--color-text);
+
+      @media (width >= 48rem) {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: center;
+      }
+    }
+
+    &__product-image {
+      display: block;
+      inline-size: 100%;
+      block-size: auto;
+    }
+
+    &__product-details {
+      display: grid;
+      justify-items: center;
+      gap: var(--space-s);
+      text-align: center;
+
+      > * {
+        margin: 0;
+      }
+
+      form {
+        display: grid;
+        justify-items: center;
+        gap: var(--space-m);
+      }
+    }
+
+    // Carte d'expédition du bloc 2
+    &__card {
+      justify-self: center;
+      inline-size: min(100%, 22rem);
+      margin: 0;
+    }
+
+    &__card-image {
+      display: block;
+      inline-size: 100%;
+      block-size: auto;
+    }
+
+    // Container query : colonnes selon la largeur du conteneur
+    &__logos {
+      container-type: inline-size;
+      inline-size: 100%;
+      max-inline-size: 64rem;
+    }
+
+    &__logo-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-xl) var(--space-m);
+      align-items: center;
+      justify-items: center;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+
+      @container (width >= 30rem) {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      @container (width >= 56rem) {
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+      }
+    }
+
+    &__logo {
+      display: block;
+      inline-size: auto;
+      max-inline-size: 100%;
+      block-size: var(--space-40);
+    }
+  }
+}
