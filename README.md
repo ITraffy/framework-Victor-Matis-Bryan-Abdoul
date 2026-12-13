@@ -11,6 +11,7 @@ Projet du module Langages HTML & CSS avancés (ESGI, 3AW).
 
 | Prénom Nom | Compte GitHub | Ce que je réalise |
 |---|---|---|
+| Matis Ngo | ton-compte-github | Page Ecommerce (`ecommerce-website.html`, `indexecommerce.html`) et composant `showcase` |
 | … | … | … |
 
 ## Lancer le projet
@@ -50,6 +51,7 @@ Décrivez vos couches (`@layer`) et l'organisation de `src/scss/`.
 | Composant | Classe ou élément | Interactif | Accessibilité vérifiée |
 |---|---|---|---|
 | Bouton | `.button` | non | focus visible, contraste |
+| Showcase | `.showcase` | non | titres sans saut de niveau, textes alternatifs |
 | … | … | … | … |
 
 ## Pages intégrées
@@ -109,3 +111,25 @@ Page Pricing de la maquette Squarespace.
 ChatGPT a été utilisé pour accompagner le développement,
 l'intégration de la maquette, la correction du code
 et la résolution des erreurs.
+
+
+## Contribution de Matis Ngo
+
+### Page réalisée
+
+Page Ecommerce de la maquette Squarespace (`ecommerce-website.html`), avec une page d'entrée (`indexecommerce.html`).
+
+### Travail réalisé
+
+- Intégration des 3 blocs de la page : hero, « Manage your online store » et « Connected commerce tools ».
+- Reproduction de la page à partir de Figma.
+- Extraction des images de la maquette (photos en AVIF, logos en PNG).
+- Mise en page adaptée aux différentes tailles d'écran.
+- HTML sémantique : lien d'évitement, un seul `h1`, titres sans saut de niveau, textes alternatifs.
+- Pied de page citant la maquette, son auteur et sa licence.
+
+### Composants et fonctionnalités
+
+- Composant `showcase` : mise en page des blocs (zones claires et sombres, colonnes, fiche produit, carte d'expédition).
+- Grille de logos qui s'adapte à la largeur de son conteneur (container query).
+- Composants du framework utilisés : `header`, `button` et `quantity`.
