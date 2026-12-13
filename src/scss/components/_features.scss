@@ -1,3 +1,4 @@
+// Features : un titre à gauche, une liste d'avantages à droite.
 @layer components {
   // Sur petit conteneur : une colonne
   .features {
@@ -6,6 +7,7 @@
     gap: var(--space-xl);
   }
 
+  // Titre sur 3 lignes, comme dans la maquette
   .features__title {
     max-inline-size: 14ch;
   }
@@ -19,10 +21,27 @@
     max-inline-size: 26rem;
   }
 
+  // Variante columns : titre au-dessus, avantages en colonnes
+  .features--columns .features__title {
+    max-inline-size: 18ch;
+  }
+
+  // Container query : 2 colonnes si le conteneur dépasse 768 px
   @container (width > 48rem) {
     .features {
       grid-template-columns: 1fr 1fr;
       gap: var(--space-2xl);
+    }
+
+    // Variante columns : 1 seule colonne, la liste passe en 3 colonnes
+    .features--columns {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .features--columns .features__list {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: var(--space-xl);
     }
   }
 }
