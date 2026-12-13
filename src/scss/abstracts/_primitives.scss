@@ -11,6 +11,7 @@ $palette: (
   "gray-800": oklch(28% 0 0deg),
   "gray-900": oklch(20% 0 0deg),
   "gray-1000": oklch(0% 0 0deg),
+  "beige-100": oklch(93.5% 0.01 85deg),
 );
 
 // Espacements, de 4 px à 96 px
@@ -27,10 +28,11 @@ $spaces: (
 
 // Tailles de texte fluides : minimum, valeur préférée, maximum
 $font-sizes: (
-  "s": clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem),
-  "m": clamp(1rem, 0.95rem + 0.25vw, 1.125rem),
-  "l": clamp(1.25rem, 1.1rem + 0.6vw, 1.6rem),
-  "xl": clamp(2.5rem, 1.6rem + 4vw, 4.5rem),
+  "s": clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem), // petit texte
+  "m": clamp(1rem, 0.95rem + 0.25vw, 1.125rem),     // texte courant
+  "l": clamp(1.125rem, 1rem + 0.5vw, 1.375rem),     // titres h3
+  "xl": clamp(1.75rem, 1.2rem + 2.5vw, 3.25rem),    // titres h2
+  "2xl": clamp(2.5rem, 1.6rem + 4vw, 4.5rem),       // titre h1
 );
 
 // Rayons : la maquette n'a que des angles droits

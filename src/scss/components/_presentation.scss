@@ -1,6 +1,4 @@
-// Présentation : texte à gauche, photo à droite.
 @layer components {
-  // Sur petit conteneur : une colonne
   .presentation {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
@@ -12,7 +10,7 @@
   }
 
   .presentation__title {
-    font-size: var(--font-size-xl);
+    font-size: var(--font-size-2xl);
   }
 
   // Lignes courtes, comme dans la maquette
@@ -26,7 +24,6 @@
     object-fit: cover;
   }
 
-  // Container query : 2 colonnes si le conteneur dépasse 768 px
   @container (width > 48rem) {
     .presentation {
       grid-template-columns: 1fr 42%;

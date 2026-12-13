@@ -1,37 +1,31 @@
+// Layout : les mises en page réutilisables.
 @layer layout {
+  // Centre la page et sert de conteneur pour les container queries
   .container {
-    // Sert de conteneur pour les container queries (ex. presentation)
     container-type: inline-size;
-    inline-size: min(100% - 2 * var(--space-m), 72rem);
+    max-inline-size: 90rem;
     margin-inline: auto;
-    padding-block: var(--space-xl);
+    padding: var(--space-xl) var(--space-l);
   }
 
-  .container--wide {
-    max-inline-size: 87.5rem;
-    inline-size: calc(100% - 2 * var(--space-m));
-  }
-
+  // Empile les enfants avec un espace régulier
   .stack {
     display: flex;
     flex-direction: column;
     gap: var(--space-m);
   }
 
+  .stack--small {
+    gap: var(--space-xs);
+  }
+
   .stack--large {
     gap: var(--space-xl);
   }
 
-  .grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
-    gap: var(--space-l);
-  }
-
-  .cluster {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: var(--space-m);
+  // Bande pleine largeur avec un fond beige
+  .band {
+    padding-block: var(--space-xl);
+    background: var(--color-surface-warm);
   }
 }
