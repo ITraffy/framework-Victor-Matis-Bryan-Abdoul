@@ -69,3 +69,43 @@ Résultats Lighthouse, tests axe, vérifications au clavier et au lecteur d'écr
 ## Usage de l'IA
 
 Outils utilisés, pour quelles tâches, et ce que nous avons vérifié ou réécrit.
+
+
+
+## Contribution de Bryan Martins
+
+### Page réalisée
+
+Page Pricing de la maquette Squarespace.
+
+### Travail réalisé
+
+- Création et mise en place des design tokens communs.
+- Définition des couleurs au format OKLCH.
+- Gestion des espacements, tailles de police et variables CSS.
+- Participation à l'organisation de l'architecture Sass.
+- Intégration de la police Arimo au format WOFF2.
+- Reproduction de la page Pricing à partir de Figma.
+- Adaptation de la page aux différentes tailles d'écran.
+
+### Composants et fonctionnalités
+
+- Cartes tarifaires réutilisables.
+- Sélecteur de facturation annuelle et mensuelle.
+- Mise à jour dynamique des prix en JavaScript.
+- Tableau comparatif des offres.
+- FAQ interactive avec details et summary.
+- Section Enterprise.
+- Boutons d'appel à l'action.
+
+### Vérifications
+
+- Stylelint : validé.
+- HTML Validate : validé.
+- Compilation du projet : validée.
+
+### Utilisation de l'intelligence artificielle
+
+ChatGPT a été utilisé pour accompagner le développement,
+l'intégration de la maquette, la correction du code
+et la résolution des erreurs.

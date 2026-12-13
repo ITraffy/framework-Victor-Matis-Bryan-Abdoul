@@ -1,120 +1,398 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Pricing – Squarespace</title>
-    <meta name="description" content="Compare Squarespace plans and pricing.">
-    <link rel="stylesheet" href="css/main.css">
-    <script type="module" src="js/main.js"></script>
-  </head>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Découvrez les offres et tarifs Squarespace.">
+  <title>Pricing — Squarespace</title>
+  <link rel="stylesheet" href="css/main.css">
+  <script type="module" src="js/main.js"></script>
+</head>
 
-  <body>
-    <a class="visually-hidden" href="#content">Skip to content</a>
+<body class="pricing-page">
+  <a class="visually-hidden" href="#content">Aller au contenu</a>
 
-    <header class="container">
-      <nav class="cluster" aria-label="Main navigation">
-        <a href="index.html">Squarespace</a>
-        <a href="pricing.html" aria-current="page">Pricing</a>
-        <a href="circle.html">Circle</a>
-        <a href="blog.html">Blog</a>
-        <a href="ecommerce-website.html">Ecommerce</a>
-      </nav>
-    </header>
+  <header class="pricing-header">
+    <div class="pricing-header__inner">
+      <a class="pricing-logo" href="index.html" aria-label="Squarespace accueil">
+        SQUARESPACE
+      </a>
 
-    <main id="content" class="container--wide stack">
+  <nav aria-label="Navigation principale" class="pricing-header__actions">
+    <a href="index.html">Products</a>
+    <a href="index.html">Templates</a>
+    <a href="blog.html">Resources</a>
+  </nav>
 
-      <section class="pricing-hero text-center">
-        <h1>Beautiful websites</h1>
-        <p>Free for 14 days</p>
-      </section>
+  <div class="pricing-header__actions">
+    <a href="#plans">Log in</a>
+    <a class="pricing-header__button" href="#plans">Get started</a>
+  </div>
+</div>
 
-      <section aria-label="Pricing plans">
-        <div class="pricing-grid">
+  </header>
 
-          <article class="pricing-card">
-            <h2 class="pricing-card__title">Personal</h2>
+  <main id="content">
 
-            <p class="pricing-card__price">
-              $16
-              <span class="pricing-card__period">/mo</span>
-            </p>
+<!-- HERO -->
+<section class="pricing-hero container text-center">
+  <h1>Beautiful websites</h1>
+  <p>Free for 14 days</p>
+</section>
 
-            <p class="pricing-card__description">
-              For personal websites.
-            </p>
+<!-- PLANS -->
+<section class="pricing-plans" id="plans"
+  aria-label="Pricing plans">
 
-            <button class="button pricing-card__action" type="button">
-              Get started
-            </button>
-          </article>
+  <div class="billing-switch">
+    <span>Pay annually</span>
+    <label class="billing-switch__control">
+      <input type="checkbox" aria-label="Pay monthly">
+      <span aria-hidden="true"></span>
+    </label>
+    <span>Pay monthly</span>
+  </div>
 
-          <article class="pricing-card pricing-card--featured">
-            <span class="pricing-card__badge">Best Value</span>
+  <div class="pricing-grid">
 
-            <h2 class="pricing-card__title">Business</h2>
+    <!-- PERSONAL -->
+    <article class="pricing-card">
+      <h2 class="pricing-card__title">Personal</h2>
 
-            <p class="pricing-card__price">
-              $23
-              <span class="pricing-card__period">/mo</span>
-            </p>
+      <p class="pricing-card__price">
+        <span data-monthly="25" data-yearly="16">$16</span>
+        <span class="pricing-card__period">/mo</span>
+      </p>
 
-            <p class="pricing-card__description">
-              For growing businesses.
-            </p>
+      <p class="pricing-card__saving">Save 30% annually</p>
 
-            <button class="button pricing-card__action" type="button">
-              Get started
-            </button>
-          </article>
+      <p class="pricing-card__description">
+        Our foundational plan with access to fully customizable,
+        best-in-class templates.
+      </p>
 
-          <article class="pricing-card">
-            <h2 class="pricing-card__title">Basic Commerce</h2>
+      <a class="pricing-card__action" href="#faq">
+        Start free trial
+      </a>
 
-            <p class="pricing-card__price">
-              $27
-              <span class="pricing-card__period">/mo</span>
-            </p>
+      <p class="pricing-card__category">Products</p>
 
-            <p class="pricing-card__description">
-              For online stores.
-            </p>
+      <ul class="pricing-card__features">
+        <li>Mobile optimized websites</li>
+        <li>Templates to fit every need</li>
+        <li>Free custom domain*</li>
+      </ul>
+    </article>
 
-            <button class="button pricing-card__action" type="button">
-              Get started
-            </button>
-          </article>
+    <!-- BUSINESS -->
+    <article class="pricing-card pricing-card--featured">
+      <span class="pricing-card__badge">Best Value</span>
 
-          <article class="pricing-card">
-            <h2 class="pricing-card__title">Advanced Commerce</h2>
+      <h2 class="pricing-card__title">Business</h2>
 
-            <p class="pricing-card__price">
-              $49
-              <span class="pricing-card__period">/mo</span>
-            </p>
+      <p class="pricing-card__price">
+        <span data-monthly="36" data-yearly="23">$23</span>
+        <span class="pricing-card__period">/mo</span>
+      </p>
 
-            <p class="pricing-card__description">
-              For advanced ecommerce.
-            </p>
+      <p class="pricing-card__saving">Save 30% annually</p>
 
-            <button class="button pricing-card__action" type="button">
-              Get started
-            </button>
-          </article>
+      <p class="pricing-card__description">
+        For those looking to grow their audience and begin taking payments.
+      </p>
 
-        </div>
-      </section>
+      <a class="pricing-card__action" href="#faq">
+        Start free trial
+      </a>
 
-    </main>
+      <p class="pricing-card__category">Products</p>
 
-    <footer class="container">
+      <ul class="pricing-card__features">
+        <li>Mobile optimized websites</li>
+        <li>Templates to fit every need</li>
+        <li>Free custom domain*</li>
+        <li>Advanced website analytics</li>
+        <li>Fully integrated ecommerce</li>
+        <li>Checkout on your domain</li>
+      </ul>
+    </article>
+
+    <!-- BASIC COMMERCE -->
+    <article class="pricing-card">
+      <h2 class="pricing-card__title">
+        Commerce <span class="pricing-card__label">Basic</span>
+      </h2>
+
+      <p class="pricing-card__price">
+        <span data-monthly="40" data-yearly="27">$27</span>
+        <span class="pricing-card__period">/mo</span>
+      </p>
+
+      <p class="pricing-card__saving">Save 25% annually</p>
+
+      <p class="pricing-card__description">
+        Selling tools to help grow your business. No transaction fees.
+      </p>
+
+      <a class="pricing-card__action" href="#faq">
+        Start free trial
+      </a>
+
+      <p class="pricing-card__category">Products</p>
+
+      <ul class="pricing-card__features">
+        <li>Mobile optimized websites</li>
+        <li>Templates to fit every need</li>
+        <li>Free custom domain*</li>
+        <li>Advanced website analytics</li>
+        <li>Fully integrated ecommerce</li>
+        <li>Checkout on your domain</li>
+        <li>Powerful merchandising</li>
+      </ul>
+    </article>
+
+    <!-- ADVANCED COMMERCE -->
+    <article class="pricing-card">
+      <h2 class="pricing-card__title">
+        Commerce <span class="pricing-card__label">Advanced</span>
+      </h2>
+
+      <p class="pricing-card__price">
+        <span data-monthly="72" data-yearly="49">$49</span>
+        <span class="pricing-card__period">/mo</span>
+      </p>
+
+      <p class="pricing-card__saving">Save 24% annually</p>
+
+      <p class="pricing-card__description">
+        All the tools necessary for the more advanced seller.
+        No transaction fees.
+      </p>
+
+      <a class="pricing-card__action" href="#faq">
+        Start free trial
+      </a>
+
+      <p class="pricing-card__category">Products</p>
+
+      <ul class="pricing-card__features">
+        <li>Mobile optimized websites</li>
+        <li>Templates to fit every need</li>
+        <li>Free custom domain*</li>
+        <li>Advanced website analytics</li>
+        <li>Fully integrated ecommerce</li>
+        <li>Checkout on your domain</li>
+        <li>Powerful merchandising</li>
+        <li>Advanced shipping</li>
+        <li>Advanced discounting</li>
+        <li>Sell subscriptions</li>
+      </ul>
+    </article>
+
+  </div>
+
+  <p class="pricing-note">
+    Prices shown in USD. Billed according to your selected plan.
+  </p>
+
+  <a class="comparison-link" href="#comparison">Compare plans ↓</a>
+</section>
+
+<!-- COMPARISON -->
+<section class="comparison-section"
+  id="comparison" hidden>
+  <div class="comparison-inner">
+
+  <h2>Compare plans</h2>
+  <p>Find the right plan for your website and business.</p>
+
+  <div class="comparison-table-wrapper">
+    <table class="comparison-table">
+      <thead>
+        <tr>
+          <th scope="col">Features</th>
+          <th scope="col">Personal</th>
+          <th scope="col">Business</th>
+          <th scope="col">Basic Commerce</th>
+          <th scope="col">Advanced Commerce</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <th scope="row">Website templates</th>
+          <td>Included</td>
+          <td>Included</td>
+          <td>Included</td>
+          <td>Included</td>
+        </tr>
+        <tr>
+          <th scope="row">Mobile optimized</th>
+          <td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td>
+        </tr>
+        <tr>
+          <th scope="row">Custom domain</th>
+          <td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td>
+        </tr>
+        <tr>
+          <th scope="row">Advanced analytics</th>
+          <td>—</td><td>Yes</td><td>Yes</td><td>Yes</td>
+        </tr>
+        <tr>
+          <th scope="row">E-commerce</th>
+          <td>—</td><td>Yes</td><td>Yes</td><td>Yes</td>
+        </tr>
+        <tr>
+          <th scope="row">Customer accounts</th>
+          <td>—</td><td>—</td><td>Yes</td><td>Yes</td>
+        </tr>
+        <tr>
+          <th scope="row">Advanced shipping</th>
+          <td>—</td><td>—</td><td>—</td><td>Yes</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  </div>
+</section>
+
+<!-- ENTERPRISE -->
+<div class="pricing-dark">
+<section class="enterprise-section">
+
+  <div class="enterprise-card">
+
+    <div class="enterprise-card__content">
+      <p class="enterprise-eyebrow">Enterprise</p>
+
+      <h2>Custom plans for<br>larger teams</h2>
+
       <p>
-        Design:
+        Our premier website solution made for
+        the unique needs of big business.
+      </p>
+
+      <a class="enterprise-button" href="#faq">
+        Learn more
+      </a>
+    </div>
+
+    <img
+      class="enterprise-card__image"
+      src="assets/img/enterprise-team.jpg"
+      alt="A team working together around computers"
+    >
+
+  </div>
+
+</section>
+  <!-- FAQ -->
+  <div class="pricing-faq" id="faq">
+
+    <h2 class="faq-title">Q&amp;A</h2>
+
+    <div class="pricing-faq__list">
+
+      <details open>
+        <summary>How long are your contracts?</summary>
+        <p>
+          Squarespace plans are paid monthly or yearly.
+          We make it simple to start — and stop —
+          your service at any time.
+        </p>
+      </details>
+
+      <details>
+        <summary>Is there a discount for yearly service?</summary>
+        <p>
+          Yes. Annual plans offer savings compared
+          with monthly billing.
+        </p>
+      </details>
+
+      <details>
+        <summary>Do I need another web host?</summary>
+        <p>
+          No. Hosting is included with your Squarespace website.
+        </p>
+      </details>
+
+      <details>
+        <summary>Can I download Squarespace?</summary>
+        <p>
+          Squarespace is an online website-building platform.
+        </p>
+      </details>
+
+      <details>
+        <summary>How do I accept payments with Squarespace Commerce?</summary>
+        <p>
+          You can accept payments through the commerce
+          features available with your plan.
+        </p>
+      </details>
+
+      <details>
+        <summary>
+          How much does it cost to process payments through Squarespace Commerce?
+        </summary>
+        <p>
+          Payment processing fees depend on your plan
+          and payment provider.
+        </p>
+      </details>
+
+    </div>
+  </div>
+
+    <!-- FINAL CTA -->
+    <section class="pricing-final-cta">
+      <h2>Design &amp; publish your website today.</h2>
+      <a class="enterprise-button" href="#plans">Try for free</a>
+    </section>
+
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>Squarespace</p>
+      <p>
+        Maquette :
         <a href="https://www.figma.com/design/jLPir3ZStHFTTz3jiC6niH/">
           Website Templates – Squarespace
         </a>
-        by StarDesign, Figma Community, CC BY 4.0.
+        par StarDesign, Figma Community, CC BY 4.0.
       </p>
-    </footer>
-  </body>
+    </div>
+  </footer>
+
+  <!-- BILLING SWITCH -->
+  <script>
+    const billing = document.querySelector('.billing-switch input');
+    const prices = document.querySelectorAll('[data-monthly]');
+    const savings = document.querySelectorAll('.pricing-card__saving');
+
+    billing.addEventListener('change', () => {
+      prices.forEach((price) => {
+        price.textContent = '$' + price.dataset[billing.checked ? 'monthly' : 'yearly'];
+      });
+      savings.forEach((saving) => {
+        saving.style.visibility = billing.checked ? 'hidden' : 'visible';
+      });
+    });
+
+    const comparisonLink = document.querySelector('.comparison-link');
+    const comparison = document.querySelector('#comparison');
+    comparisonLink.setAttribute('aria-expanded', 'false');
+    comparisonLink.setAttribute('aria-controls', 'comparison');
+    comparisonLink.addEventListener('click', (event) => {
+      event.preventDefault();
+      comparison.hidden = !comparison.hidden;
+      comparisonLink.setAttribute('aria-expanded', String(!comparison.hidden));
+    });
+  </script>
+</body>
 </html>
